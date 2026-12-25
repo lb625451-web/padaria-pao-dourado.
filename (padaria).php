@@ -9,7 +9,7 @@ $produtos = $stmt->fetchAll(PDO::FETCH_ASSOC);
 
 	<heard>
 		<title> Padaria braz</title>
-		<link rel="stylesheet" type="text/css" href=".css">
+		<link rel="estilo.css" type="text/css" href=".css">
 		<link rel="script" href="produto.php">
 	
 	</heard>
