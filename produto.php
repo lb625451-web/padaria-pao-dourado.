@@ -35,15 +35,12 @@ $IMAGENS = $stmt->fetch(PDO::FETCH_ASSOC);
 
 ?>
 
-
-
-
 <!DOCTYPE html>
 <html lang="pt-BR">
     <head>
         <meta charset="UTF-8">
         <title><?= htmlspecialchars($produtos['nome']) ?> - Padaria</title>
-        <link rel="stylesheet" type="text/css" href=".css">
+        <link rel="estilo.css" type="text/css" href=".css">
     </head>
     <body>
         <div id="div1">
